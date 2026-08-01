@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "sol-brand-skill-msaxojrh",
+  "title": "Sol brand skill",
+  "version": "0.1.0",
+  "description": "--- name: sol-brand description: Sol bilingual AI receptionist brand system — tokens, voice, logos, imagery from solreception.com user-invocable: true ---",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

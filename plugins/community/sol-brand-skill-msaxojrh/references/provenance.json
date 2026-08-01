@@ -1,0 +1,19 @@
+{
+  "candidateId": "324cd405-a832-44fa-9149-ee1e97cfa572",
+  "projectId": "brand-solreception-1328ee",
+  "runId": "78eae9ee-4534-42df-8781-e318dfb9785f",
+  "conversationId": "e98ee507-fbb1-4f51-ab7e-9ac794be35f3",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1785621991968
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 1862,
+      "copied": true
+    }
+  ]
+}
